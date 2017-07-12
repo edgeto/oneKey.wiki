@@ -1,2 +1,2 @@
-根据自身需要写的一键安装php环境，mysql用的是5.7，采用的是开箱即用版本，故没有写进脚本里面，详情在mysql/mysql.txt
-php7+nginx12+mysql5.7
+#根据自身需要写的一键安装php环境，mysql用的是5.7，采用的是开箱即用版本，故没有写进脚本里面，详情在mysql/mysql.txt
+#php7+nginx12+mysql5.7
